@@ -1,0 +1,1 @@
+This tool designed to streamline educational administration and e-learning experience. This web application aimed to provide user-friendly, efficient, and secure platform for online educated, facilitating better learning and user satisfaction.
